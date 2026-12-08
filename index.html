@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  <link rel="stylesheet" type="text/css" href="stylesheet.css?v=compact-profile">
   <link rel="icon" href="img/jinchuan.jpg">
   <script src="paper-metrics.js?v=weekly-stars" defer></script>
 </head>
@@ -27,19 +27,19 @@
         <div class="bio-text">
           <p>
             I am currently a Ph.D. student at <a href="https://www.zju.edu.cn/">Zhejiang University</a>,
-            advised by <a href="https://cshen.github.io/">Prof. Chunhua Shen</a> and
-            <a href="https://stan-haochen.github.io/">Prof. Hao Chen</a>.
+            advised by <a href="https://cshen.github.io/">Prof. Chunhua Shen</a>.
+            I work closely with <a href="https://stan-haochen.github.io/">Prof. Hao Chen</a>.
+            I received my B.Eng. and M.Eng. degrees from <a href="https://www.buaa.edu.cn/">Beihang University</a>,
+            where I was advised by <a href="http://miaowang.me/">Prof. Miao Wang</a> and
+            <a href="https://cg.cs.tsinghua.edu.cn/shimin.htm">Prof. Shimin Hu</a>.
+          </p>
+          <p>
             My research centers on <em>reconstruction and manipulation</em> — reconstructing
             hand–object interaction from video and retargeting it into physically consistent
             simulation. My goal is to build scalable, efficient, and robust systems that turn
             Internet-scale human videos into high-quality manipulation data, and, on top of it,
             robot learning systems that unify perception and dexterous manipulation toward
             reliable general-purpose robots in the real world.
-          </p>
-          <p>
-            I received my B.Eng. and M.Eng. degrees from <a href="https://www.buaa.edu.cn/">Beihang University</a>,
-            where I was fortunate to work with <a href="http://miaowang.me/">Prof. Miao Wang</a> and
-            <a href="https://cg.cs.tsinghua.edu.cn/shimin.htm">Prof. Shimin Hu</a>.
           </p>
         </div>
         <nav class="social-links">
@@ -62,8 +62,63 @@
     <!-- ② SELECTED PUBLICATIONS -->
     <section id="research">
       <h2 class="section-heading">Selected Publications</h2>
+      <p class="publication-legend">* Equal contribution &nbsp;·&nbsp; ‡ Project Lead</p>
 
       <div class="papers">
+
+        <!-- ReDexT -->
+        <div class="paper">
+          <div class="paper-thumb">
+            <div class="one">
+              <img src="img/redext.webp?v=bimanual-saucepan" width="520" height="325" loading="lazy" alt="Two simulated robot hands using a spatula and holding a saucepan">
+            </div>
+          </div>
+          <div class="paper-meta">
+            <p class="paper-title">ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting</p>
+            <p class="paper-authors">
+              <strong>Jin-Chuan Shi</strong><sup>*</sup>,
+              Yangjinhui Xu<sup>*</sup>,
+              <a href="https://li-liyang.github.io/">Liyang Li</a>,
+              <a href="https://z-mu-z.github.io/">Muzhi Zhu</a>,
+              Jiadong Hong,
+              Yue Hu,
+              <a href="https://stan-haochen.github.io/">Hao Chen</a>,
+              <a href="https://cshen.github.io/">Chunhua Shen</a>
+            </p>
+            <p class="paper-venue"><em>arXiv preprint</em>, <time datetime="2026-12-01">Dec. 2026</time></p>
+            <p class="paper-links">
+              <a href="https://arxiv.org/abs/2612.02194">Paper</a> /
+              <a href="https://aim-uofa.github.io/ReDexT/">Project Page</a> /
+              <a href="https://github.com/aim-uofa/ReDexT">GitHub</a>
+            </p>
+          </div>
+        </div>
+
+        <!-- VACO -->
+        <div class="paper">
+          <div class="paper-thumb">
+            <div class="one">
+              <img src="img/vaco.webp" width="520" height="325" loading="lazy" alt="Two views of a hand holding a mug and the corresponding predicted hand contact maps">
+            </div>
+          </div>
+          <div class="paper-meta">
+            <p class="paper-title">VACO: Vertex-Aligned Decoding for Dense Hand Contact Estimation from a Single Image</p>
+            <p class="paper-authors">
+              Binhong Ye<sup>*</sup>,
+              <strong>Jin-Chuan Shi</strong><sup>*</sup><sup title="Project Lead">‡</sup>,
+              Tao Liu,
+              Xin Wang,
+              <a href="https://stan-haochen.github.io/">Hao Chen</a>,
+              <a href="https://cshen.github.io/">Chunhua Shen</a>
+            </p>
+            <p class="paper-venue"><em>AAAI</em>, 2027</p>
+            <p class="paper-links">
+              <a href="https://arxiv.org/abs/2611.17755">Paper</a> /
+              <a href="https://vaco-contact.github.io/">Project Page</a> /
+              <a href="https://github.com/aim-uofa/VACO">GitHub</a>
+            </p>
+          </div>
+        </div>
 
         <!-- AGILE -->
         <div class="paper" onmouseout="agile_stop()" onmouseover="agile_start()">
@@ -128,7 +183,7 @@
               <a href="https://scholar.google.com/citations?user=LTzbpW8AAAAJ&hl=zh-CN">Hao-Bin Duan</a>,
               Shao-Hua Guan
             </p>
-            <p class="paper-venue"><em>CVPR</em>, 2024 &nbsp;·&nbsp; <em>TPAMI</em>, 2025</p>
+            <p class="paper-venue"><em>CVPR</em>, 2024 / <em>TPAMI</em>, 2025</p>
             <p class="paper-links">
               <a href="https://arxiv.org/pdf/2311.18482.pdf">Paper</a> /
               <a href="https://buaavrcg.github.io/LEGaussians/">Project Page</a> /
@@ -218,7 +273,7 @@
     <!-- ⑥ FOOTER -->
     <footer>
       <p>
-        Last updated: Sep. 2026 &nbsp;·&nbsp;
+        Last updated: Dec. 2026 &nbsp;·&nbsp;
         Web page design credit to <a href="https://jonbarron.info">Jon Barron</a>
       </p>
     </footer>
