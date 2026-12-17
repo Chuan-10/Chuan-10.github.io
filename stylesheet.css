@@ -57,9 +57,7 @@ strong { font-weight: 600; color: inherit; }
   display: flex;
   align-items: flex-start;
   gap: 46px;
-  padding-bottom: 46px;
-  margin-bottom: 44px;
-  border-bottom: 1px solid var(--border);
+  margin-bottom: 36px;
 }
 
 .bio { flex: 1; min-width: 0; }
@@ -159,15 +157,129 @@ section { margin-bottom: 44px; }
   background: var(--accent);
 }
 
+/* ── NEWS ── */
+#news {
+  position: relative;
+  margin-bottom: 32px;
+  scroll-margin-top: 24px;
+}
+
+#news .section-heading { margin-bottom: 14px; }
+
+.news-list {
+  list-style: none;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.news-list li {
+  display: grid;
+  grid-template-columns: 6.2em minmax(0, 1fr);
+  align-items: baseline;
+  gap: 8px;
+}
+
+.news-list li + li { margin-top: 7px; }
+
+.news-list time {
+  color: var(--text-muted);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.news-archive { margin-top: 0; }
+.news-archive .news-list { padding-top: 7px; }
+
+.news-archive summary {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 34px;
+  list-style: none;
+}
+
+.news-archive summary::-webkit-details-marker { display: none; }
+.news-archive:not([open]) summary span:last-child,
+.news-archive[open] summary span:first-child { display: none; }
+
+.news-archive summary::after {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-2px) rotate(45deg);
+  margin-right: 2px;
+}
+
+.news-archive[open] summary::after { transform: translateY(2px) rotate(225deg); }
+
 /* ── PAPERS ── */
-#research .section-heading { margin-bottom: 8px; }
+#research, #all-publications { scroll-margin-top: 24px; }
+
+.publication-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+  padding-bottom: 0;
+}
+
+.publication-heading h2 { font: inherit; }
+
+.publication-heading nav {
+  display: flex;
+  gap: 20px;
+  font: 400 15px/1.5 var(--font-sans);
+  letter-spacing: normal;
+}
+
+.publication-heading a {
+  color: var(--text-muted);
+  border-bottom: 2px solid transparent;
+  padding: 2px 0 10px;
+  margin-bottom: -1px;
+}
+
+.publication-heading:not(:target) a[href="#research"],
+.publication-heading:target a[href="#all-publications"] {
+  color: var(--accent);
+  border-color: currentColor;
+  font-weight: 600;
+}
+
+.publication-heading nav a:hover { color: var(--link-hover); }
+.publication-heading a span { font-size: 13px; }
 
 .publication-legend {
   color: var(--text-muted);
   font-size: 13px;
 }
 
-.papers { display: flex; flex-direction: column; }
+.paper-group {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 20px 0 0;
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.paper-group::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.paper + .paper-group { margin-top: 12px; }
 
 .paper {
   display: flex;
@@ -175,50 +287,48 @@ section { margin-bottom: 44px; }
   padding: 20px 0;
 }
 
-/* thumbnail container — preserves the hover-video overlay mechanic */
 .paper-thumb {
   flex-shrink: 0;
   width: var(--thumb-w);
-  display: flex;
-  align-items: flex-start;
   padding-top: 2px;
 }
 
-.one {
-  width: var(--thumb-w);
-  position: relative;
+.paper-thumb img {
+  display: block;
+  width: 100%;
+  height: auto;
   border-radius: 5px;
-  overflow: hidden;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.10);
 }
 
-.one > img {
-  width: 100%;
-  height: auto;
-  display: block;
+/* The URL fragment opens the complete list, including without JavaScript. */
+.publication-heading:not(:target) ~ .papers :is(.paper-group, .paper:not(.selected)),
+.publication-heading:target ~ .papers :is(.paper-thumb, .paper-metrics) {
+  display: none;
 }
 
-.two {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  transition: opacity 0.22s ease-in-out;
-  -moz-transition: opacity 0.22s ease-in-out;
-  -webkit-transition: opacity 0.22s ease-in-out;
+.publication-heading:target ~ .papers .paper {
+  padding: 16px 0;
 }
 
-.two video {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
+.publication-heading:target ~ .papers .paper + .paper {
+  border-top: 1px solid var(--border);
 }
+
+.publication-heading:target ~ .papers .paper-title { margin-bottom: 2px; }
+
+.publication-heading:target ~ .papers :is(.paper-venue, .paper-links) {
+  display: inline-block;
+  margin-bottom: 0;
+}
+
+.publication-heading:target ~ .papers .paper-venue { margin-right: 12px; }
 
 /* paper text */
 .paper-meta { flex: 1; min-width: 0; }
 
 .paper-title {
+  text-wrap: balance;
   font-size: 15px;
   font-weight: 600;
   color: var(--heading);
@@ -232,7 +342,10 @@ section { margin-bottom: 44px; }
   margin-bottom: 3px;
 }
 
+.paper-authors sup { line-height: 0; }
+
 .paper-authors strong {
+  white-space: nowrap;
   color: var(--text);
   font-weight: 600;
 }
@@ -257,7 +370,7 @@ section { margin-bottom: 44px; }
   margin-bottom: 8px;
 }
 
-.paper-links a { font-size: 13.5px; }
+.paper-links a { white-space: nowrap; }
 
 .paper-metrics {
   display: flex;
@@ -273,7 +386,6 @@ section { margin-bottom: 44px; }
 .paper-metrics a:hover, .paper-metrics a:focus { color: var(--link-hover); }
 .metric-value { color: var(--text); font-weight: 600; }
 .star-icon { color: var(--accent); font-size: 12px; }
-.metric-source { font-size: 12px; }
 .paper-metric[data-stale="true"]::after { content: ' (cached)'; font-size: 12px; }
 
 .paper-abstract {
@@ -401,6 +513,10 @@ span.highlight { background-color: #FFF8E6; }
   .photo-wrapper { width: 140px; }
   .profile-photo { width: 140px; height: 140px; }
 
-  .paper { flex-direction: column; }
-  .paper-thumb { width: 100%; justify-content: center; }
+  .news-list li { grid-template-columns: 5.2em minmax(0, 1fr); }
+  .news-list time { font-size: 13px; }
+  .publication-heading nav { gap: 14px; font-size: 14px; }
+  .publication-heading:target ~ .papers .paper-venue { display: block; margin-right: 0; }
+  .paper { flex-direction: column; gap: 14px; }
+  .paper-thumb { max-width: 100%; align-self: center; }
 }

@@ -13,7 +13,15 @@ from urllib.parse import parse_qs, urlencode, urlsplit
 from urllib.request import Request, urlopen
 
 AUTHOR_ID = 'N1Imm0oAAAAJ'
-ARTICLE_IDS = ('ufrVoPGSRksC', 'UeHWp8X0CEIC', 'Tyk-4Ss8FVUC', 'qjMakFHDy7sC')
+ARTICLE_IDS = (
+    'UebtZRa9Y70C',  # ReDexT
+    'LkGwnXOMwfcC',  # VACO
+    'YsMSGLbcyi4C',  # TriSplat
+    'ufrVoPGSRksC',  # AGILE
+    'UeHWp8X0CEIC',  # LEGaussians (CVPR)
+    'Tyk-4Ss8FVUC',  # LEGaussians (TPAMI)
+    'qjMakFHDy7sC',  # BakedAvatar
+)
 MAX_BYTES = 2_000_000
 MAX_COUNT = 2**53 - 1
 
@@ -120,7 +128,7 @@ def serpapi_counts(key):
 
 def validate(counts):
     if set(counts) != set(ARTICLE_IDS):
-        raise UpdateError('Google Scholar did not return all four selected records')
+        raise UpdateError('Google Scholar did not return all selected records')
     if any(type(value) is not int or not 0 <= value <= MAX_COUNT for value in counts.values()):
         raise UpdateError('Google Scholar returned an invalid citation count')
 
@@ -139,7 +147,7 @@ def main(output):
     temporary = target.with_suffix(target.suffix + '.tmp')
     temporary.write_text(json.dumps(result, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
     temporary.replace(target)
-    print('Updated Google Scholar citations for four records.')
+    print(f'Updated Google Scholar citations for {len(ARTICLE_IDS)} records.')
 
 
 if __name__ == '__main__':

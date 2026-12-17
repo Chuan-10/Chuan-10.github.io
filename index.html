@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" type="text/css" href="stylesheet.css?v=compact-profile">
+  <link rel="stylesheet" type="text/css" href="stylesheet.css?v=compact-selected">
   <link rel="icon" href="img/jinchuan.jpg">
   <script src="paper-metrics.js?v=weekly-stars" defer></script>
 </head>
@@ -26,7 +26,7 @@
         </div>
         <div class="bio-text">
           <p>
-            I am currently a Ph.D. student at <a href="https://www.zju.edu.cn/">Zhejiang University</a>,
+            I am currently a Ph.D. candidate at <a href="https://www.zju.edu.cn/">Zhejiang University</a>,
             advised by <a href="https://cshen.github.io/">Prof. Chunhua Shen</a>.
             I work closely with <a href="https://stan-haochen.github.io/">Prof. Hao Chen</a>.
             I received my B.Eng. and M.Eng. degrees from <a href="https://www.buaa.edu.cn/">Beihang University</a>,
@@ -47,7 +47,7 @@
           <span class="divider">/</span>
           <a href="https://scholar.google.com/citations?user=N1Imm0oAAAAJ">Google Scholar</a>
           <span class="divider">/</span>
-          <a href="https://github.com/Chuan-10">Github</a>
+          <a href="https://github.com/Chuan-10">Code</a>
           <!-- <span class="divider">/</span>
           <a href="blog/index.html">Blog</a> -->
         </nav>
@@ -59,172 +59,279 @@
       </div>
     </header>
 
-    <!-- ② SELECTED PUBLICATIONS -->
+    <!-- ② NEWS -->
+    <section id="news" aria-labelledby="news-title">
+      <h2 class="section-heading" id="news-title">News</h2>
+      <ul class="news-list">
+        <li><time datetime="2026-12">Dec. 2026</time><span>Two papers accepted at <strong>ICLR 2027</strong>.</span></li>
+        <li><time datetime="2026-11">Nov. 2026</time><span>One paper accepted at <strong>AAAI 2027</strong>.</span></li>
+        <li><time datetime="2026-03">Mar. 2026</time><span>One paper accepted at <strong>SIGGRAPH 2026</strong>.</span></li>
+      </ul>
+      <details class="news-archive">
+        <summary><span>All news</span><span>Show less</span></summary>
+        <ul class="news-list">
+          <li><time datetime="2025">2025</time><span>One paper accepted by <strong>IEEE TPAMI</strong>.</span></li>
+          <li><time datetime="2024">2024</time><span>Received the <strong>National Scholarship</strong>.</span></li>
+          <li><time datetime="2024">2024</time><span>One paper accepted at <strong>CVPR 2024</strong>.</span></li>
+          <li><time datetime="2023">2023</time><span>One paper accepted at <strong>SIGGRAPH Asia 2023</strong> and one by <strong>IEEE TVCG</strong>.</span></li>
+          <li><time datetime="2022">2022</time><span>Named one of the <strong>Outstanding Graduates of Beijing’s Higher Education Institutions</strong>.</span></li>
+          <li><time datetime="2022">2022</time><span>One paper accepted at <strong>IEEE VR 2022</strong>.</span></li>
+          <li><time datetime="2021">2021</time><span>One paper accepted at <strong>IEEE VR 2021</strong>.</span></li>
+          <li><time datetime="2018">2018</time><span>Received the <strong>Freshman Academic Scholarship (Special Prize)</strong> at Beihang University.</span></li>
+        </ul>
+      </details>
+    </section>
+
+    <!-- ③ PUBLICATIONS -->
     <section id="research">
-      <h2 class="section-heading">Selected Publications</h2>
+      <div class="section-heading publication-heading" id="all-publications">
+        <h2>Publications</h2>
+        <nav aria-label="Publication view">
+          <a href="#research">Selected</a>
+          <a href="#all-publications">All <span>(15)</span></a>
+        </nav>
+      </div>
       <p class="publication-legend">* Equal contribution &nbsp;·&nbsp; ‡ Project Lead</p>
 
       <div class="papers">
-
+        <h3 class="paper-group">arXiv Preprints</h3>
         <!-- ReDexT -->
-        <div class="paper">
+        <article class="paper selected">
           <div class="paper-thumb">
-            <div class="one">
-              <img src="img/redext.webp?v=bimanual-saucepan" width="520" height="325" loading="lazy" alt="Two simulated robot hands using a spatula and holding a saucepan">
-            </div>
+            <img src="img/redext.webp?v=bimanual-saucepan" width="520" height="325" alt="Two simulated robot hands using a spatula and holding a saucepan" loading="lazy">
           </div>
           <div class="paper-meta">
-            <p class="paper-title">ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting</p>
+            <h4 class="paper-title">ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting</h4>
             <p class="paper-authors">
-              <strong>Jin-Chuan Shi</strong><sup>*</sup>,
-              Yangjinhui Xu<sup>*</sup>,
-              <a href="https://li-liyang.github.io/">Liyang Li</a>,
-              <a href="https://z-mu-z.github.io/">Muzhi Zhu</a>,
-              Jiadong Hong,
-              Yue Hu,
-              <a href="https://stan-haochen.github.io/">Hao Chen</a>,
-              <a href="https://cshen.github.io/">Chunhua Shen</a>
+              <strong>Jin-Chuan Shi</strong><sup>*</sup>, Yangjinhui Xu<sup>*</sup>, <a href="https://li-liyang.github.io/">Liyang Li</a>, <a href="https://z-mu-z.github.io/">Muzhi Zhu</a>, Jiadong Hong, Yue Hu, <a href="https://stan-haochen.github.io/">Hao Chen</a>, <a href="https://cshen.github.io/">Chunhua Shen</a>
             </p>
-            <p class="paper-venue"><em>arXiv preprint</em>, <time datetime="2026-12-01">Dec. 2026</time></p>
+            <p class="paper-venue"><time datetime="2026-12">Dec. 2026</time></p>
             <p class="paper-links">
               <a href="https://arxiv.org/abs/2612.02194">Paper</a> /
               <a href="https://aim-uofa.github.io/ReDexT/">Project Page</a> /
-              <a href="https://github.com/aim-uofa/ReDexT">GitHub</a>
+              <a href="https://github.com/aim-uofa/ReDexT" title="Official repository · Code pending release">Code</a>
+            </p>
+            <p class="paper-metrics" data-repo="aim-uofa/ReDexT" data-works="UebtZRa9Y70C">
+              <a class="paper-metric" href="https://github.com/aim-uofa/ReDexT/stargazers" data-stars title="GitHub stars, updated weekly">
+                <span class="star-icon" aria-hidden="true">★</span> <span class="metric-value" data-value>2</span> stars
+              </a>
+              <span class="paper-metric" data-citations title="Citations from Google Scholar">
+                <span class="metric-value" data-value>—</span> citations
+              </span>
             </p>
           </div>
-        </div>
+        </article>
 
-        <!-- VACO -->
-        <div class="paper">
+        <!-- Beyond the Happy Path -->
+        <article class="paper">
+          <div class="paper-meta">
+            <h4 class="paper-title">Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures</h4>
+            <p class="paper-authors">
+              Zhiyue Zhao<sup>*</sup>, Mingyu Liu<sup>*</sup>, Bolin Zhang, <a href="https://li-liyang.github.io/">Liyang Li</a>, Guangyu Huang, Canyu Zhao, <strong>Jin-Chuan Shi</strong>, Haokai Zhang, <a href="https://stan-haochen.github.io/">Hao Chen</a>, <a href="https://cshen.github.io/">Chunhua Shen</a>
+            </p>
+            <p class="paper-venue"><time datetime="2026-11">Nov. 2026</time></p>
+            <p class="paper-links">
+              <a href="https://arxiv.org/abs/2611.33925">Paper</a> /
+              <a href="https://aim-uofa.github.io/WorldReforge/">Project Page</a> /
+              <a href="https://github.com/aim-uofa/WorldReforge">Code</a>
+            </p>
+          </div>
+        </article>
+
+        <!-- RoboHarness-RL -->
+        <article class="paper">
+          <div class="paper-meta">
+            <h4 class="paper-title">RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation</h4>
+            <p class="paper-authors">
+              <a href="https://li-liyang.github.io/">Liyang Li</a><sup>*</sup>, Mingyu Liu<sup>*</sup>, Xiaoman Li, Zhiyue Zhao, <strong>Jin-Chuan Shi</strong>, Canyu Zhao, Haokai Zhang, Jinyuan Tian, Linhao Zhong, <a href="https://stan-haochen.github.io/">Hao Chen</a>, <a href="https://cshen.github.io/">Chunhua Shen</a>
+            </p>
+            <p class="paper-venue"><time datetime="2026-11">Nov. 2026</time></p>
+            <p class="paper-links">
+              <a href="https://arxiv.org/abs/2611.32016">Paper</a> /
+              <a href="https://aim-uofa.github.io/RoboHarness-RL/">Project Page</a> /
+              <a href="https://github.com/aim-uofa/RoboHarness-RL">Code</a>
+            </p>
+          </div>
+        </article>
+
+        <!-- CoEvoWhen -->
+        <article class="paper">
+          <div class="paper-meta">
+            <h4 class="paper-title">CoEvoWhen: Policy-Tool Coevolution for Ultra-Long Video Temporal Grounding</h4>
+            <p class="paper-authors">
+              Yiduo Jia, <a href="https://z-mu-z.github.io/">Muzhi Zhu</a>, <strong>Jin-Chuan Shi</strong>, Hao Zhong, Yuling Xi, Ke Liu, <a href="https://stan-haochen.github.io/">Hao Chen</a>
+            </p>
+            <p class="paper-venue"><time datetime="2026-09">Sept. 2026</time></p>
+            <p class="paper-links">
+              <a href="https://arxiv.org/abs/2609.40048">Paper</a> /
+              <a href="https://aim-uofa.github.io/CoEvoWhen/">Project Page</a> /
+              <a href="https://github.com/aim-uofa/CoEvoWhen" title="Official repository · Project website and demos">Code</a>
+            </p>
+          </div>
+        </article>
+
+        <!-- Mono4DEditor -->
+        <article class="paper">
+          <div class="paper-meta">
+            <h4 class="paper-title">Mono4DEditor: Text-Driven 4D Scene Editing from Monocular Video via Point-Level Localization of Language-Embedded Gaussians</h4>
+            <p class="paper-authors">
+              <strong>Jin-Chuan Shi</strong><sup>*</sup>, Chengye Su<sup>*</sup>, Jiajun Wang, <a href="https://faculty.runi.ac.il/arik/site/index.asp">Ariel Shamir</a>, <a href="http://miaowang.me/">Miao Wang</a>
+            </p>
+            <p class="paper-venue"><time datetime="2025-10">Oct. 2025</time></p>
+            <p class="paper-links">
+              <a href="https://arxiv.org/abs/2510.09438">Paper</a>
+            </p>
+          </div>
+        </article>
+
+        <h3 class="paper-group">Accepted Papers</h3>
+        <!-- HORIZON -->
+        <article class="paper">
+          <div class="paper-meta">
+            <h4 class="paper-title">HORIZON: Recoverability-Governed Curriculum for Physical-Domain Scaling</h4>
+            <p class="paper-authors">
+              Chenhao Bai, Liqin Lu, Kaijun Wang, Hui Chen, <strong>Jin-Chuan Shi</strong>, Yuyang Liu, <a href="https://stan-haochen.github.io/">Hao Chen</a>, <a href="https://cshen.github.io/">Chunhua Shen</a>
+            </p>
+            <p class="paper-venue"><em>ICLR</em>, 2027</p>
+            <p class="paper-links">
+              <a href="https://arxiv.org/abs/2606.05143">Paper</a>
+            </p>
+          </div>
+        </article>
+
+        <!-- TriSplat -->
+        <article class="paper selected">
           <div class="paper-thumb">
-            <div class="one">
-              <img src="img/vaco.webp" width="520" height="325" loading="lazy" alt="Two views of a hand holding a mug and the corresponding predicted hand contact maps">
-            </div>
+            <img src="img/trisplat.webp" width="520" height="325" alt="Humanoid and quadruped robots in a reconstructed outdoor courtyard" loading="lazy">
           </div>
           <div class="paper-meta">
-            <p class="paper-title">VACO: Vertex-Aligned Decoding for Dense Hand Contact Estimation from a Single Image</p>
+            <h4 class="paper-title">TriSplat: Simulation-Ready Feed-Forward 3D Scene Reconstruction</h4>
             <p class="paper-authors">
-              Binhong Ye<sup>*</sup>,
-              <strong>Jin-Chuan Shi</strong><sup>*</sup><sup title="Project Lead">‡</sup>,
-              Tao Liu,
-              Xin Wang,
-              <a href="https://stan-haochen.github.io/">Hao Chen</a>,
-              <a href="https://cshen.github.io/">Chunhua Shen</a>
+              <a href="https://lhmd.top/">Weijie Wang</a><sup>*</sup>, Zimu Li<sup>*</sup>, <strong>Jin-Chuan Shi</strong>, <a href="https://steve-zeyu-zhang.github.io/">Zeyu Zhang</a>, <a href="https://botaoye.github.io/">Botao Ye</a>, <a href="https://people.inf.ethz.ch/~pomarc/">Marc Pollefeys</a>, <a href="https://donydchen.github.io/">Donny Y. Chen</a>, <a href="https://bohanzhuang.github.io/">Bohan Zhuang</a>
+            </p>
+            <p class="paper-venue"><em>ICLR</em>, 2027</p>
+            <p class="paper-links">
+              <a href="https://arxiv.org/abs/2605.26115">Paper</a> /
+              <a href="https://lhmd.top/trisplat/">Project Page</a> /
+              <a href="https://github.com/ziplab/TriSplat">Code</a>
+            </p>
+            <p class="paper-metrics" data-repo="ziplab/TriSplat" data-works="YsMSGLbcyi4C">
+              <a class="paper-metric" href="https://github.com/ziplab/TriSplat/stargazers" data-stars title="GitHub stars, updated weekly">
+                <span class="star-icon" aria-hidden="true">★</span> <span class="metric-value" data-value>366</span> stars
+              </a>
+              <span class="paper-metric" data-citations title="Citations from Google Scholar">
+                <span class="metric-value" data-value>—</span> citations
+              </span>
+            </p>
+          </div>
+        </article>
+
+        <!-- VACO -->
+        <article class="paper selected">
+          <div class="paper-thumb">
+            <img src="img/vaco.webp" width="520" height="325" alt="Two views of a hand holding a mug and the corresponding predicted hand contact maps" loading="lazy">
+          </div>
+          <div class="paper-meta">
+            <h4 class="paper-title">VACO: Vertex-Aligned Decoding for Dense Hand Contact Estimation from a Single Image</h4>
+            <p class="paper-authors">
+              Binhong Ye<sup>*</sup>, <strong>Jin-Chuan Shi</strong><sup>*</sup><sup title="Project Lead">‡</sup>, Tao Liu, Xin Wang, <a href="https://stan-haochen.github.io/">Hao Chen</a>, <a href="https://cshen.github.io/">Chunhua Shen</a>
             </p>
             <p class="paper-venue"><em>AAAI</em>, 2027</p>
             <p class="paper-links">
               <a href="https://arxiv.org/abs/2611.17755">Paper</a> /
               <a href="https://vaco-contact.github.io/">Project Page</a> /
-              <a href="https://github.com/aim-uofa/VACO">GitHub</a>
+              <a href="https://github.com/aim-uofa/VACO" title="Official repository · Code pending release">Code</a>
+            </p>
+            <p class="paper-metrics" data-repo="aim-uofa/VACO" data-works="LkGwnXOMwfcC">
+              <a class="paper-metric" href="https://github.com/aim-uofa/VACO/stargazers" data-stars title="GitHub stars, updated weekly">
+                <span class="star-icon" aria-hidden="true">★</span> <span class="metric-value" data-value>0</span> stars
+              </a>
+              <span class="paper-metric" data-citations title="Citations from Google Scholar">
+                <span class="metric-value" data-value>—</span> citations
+              </span>
             </p>
           </div>
-        </div>
+        </article>
 
         <!-- AGILE -->
-        <div class="paper" onmouseout="agile_stop()" onmouseover="agile_start()">
+        <article class="paper selected">
           <div class="paper-thumb">
-            <div class="one">
-              <div class="two" id="agile_image"></div>
-              <img src="img/agile.png" alt="AGILE">
-            </div>
+            <img src="img/agile.png" width="1170" height="940" alt="AGILE" loading="lazy">
           </div>
           <div class="paper-meta">
-            <p class="paper-title">AGILE: Hand-Object Interaction Reconstruction from Video via Agentic Generation</p>
+            <h4 class="paper-title">AGILE: Hand-Object Interaction Reconstruction from Video via Agentic Generation</h4>
             <p class="paper-authors">
-              <strong>Jin-Chuan Shi</strong><sup>*</sup>,
-              Binhong Ye<sup>*</sup>,
-              Tao Liu,
-              Xiaoyang Liu,
-              Yangjinhui Xu,
-              Junzhe He,
-              Zeju Li,
-              <a href="https://stan-haochen.github.io/">Hao Chen</a>,
-              <a href="https://cshen.github.io/">Chunhua Shen</a>
+              <strong>Jin-Chuan Shi</strong><sup>*</sup>, Binhong Ye<sup>*</sup>, Tao Liu, Xiaoyang Liu, Yangjinhui Xu, Junzhe He, Zeju Li, <a href="https://stan-haochen.github.io/">Hao Chen</a>, <a href="https://cshen.github.io/">Chunhua Shen</a>
             </p>
-            <p class="paper-venue"><em>ACM SIGGRAPH (Conference Track)</em>, 2026</p>
+            <p class="paper-venue"><em>ACM SIGGRAPH</em>, 2026</p>
             <p class="paper-links">
               <a href="https://arxiv.org/abs/2602.04672">Paper</a> /
               <a href="https://agile-hoi.github.io/">Project Page</a> /
-              <a href="https://github.com/Chuan-10/AGILE">Code</a>
+              <a href="https://github.com/aim-uofa/AGILE">Code</a>
             </p>
-            <p class="paper-metrics" data-repo="Chuan-10/AGILE" data-works="ufrVoPGSRksC">
-              <a class="paper-metric" href="https://github.com/Chuan-10/AGILE/stargazers" data-stars title="GitHub stars, updated weekly">
+            <p class="paper-metrics" data-repo="aim-uofa/AGILE" data-works="ufrVoPGSRksC">
+              <a class="paper-metric" href="https://github.com/aim-uofa/AGILE/stargazers" data-stars title="GitHub stars, updated weekly">
                 <span class="star-icon" aria-hidden="true">★</span> <span class="metric-value" data-value>70</span> stars
               </a>
               <span class="paper-metric" data-citations title="Citations from Google Scholar">
-                <span class="metric-value" data-value>—</span> citations <span class="metric-source">(Google Scholar)</span>
+                <span class="metric-value" data-value>—</span> citations
               </span>
             </p>
           </div>
-        </div>
-        <script type="text/javascript">
-          function agile_start() { document.getElementById('agile_image').style.opacity = "1"; }
-          function agile_stop()  { document.getElementById('agile_image').style.opacity = "0"; }
-          agile_stop();
-        </script>
+        </article>
+
+        <!-- AoE -->
+        <article class="paper">
+          <div class="paper-meta">
+            <h4 class="paper-title">AoE: Always-on Egocentric Human Video Collection for Embodied AI</h4>
+            <p class="paper-authors">
+              Bowen Yang<sup>*</sup>, Zishuo Li<sup>*</sup>, Yang Sun<sup>*</sup>, Changtao Miao<sup>*</sup>, Yifan Yang, Man Luo, Xiaotong Yan, Feng Jiang, <strong>Jin-Chuan Shi</strong>, Yankai Fu, Ning Chen, Junkai Zhao, Pengwei Wang, Guocai Yao, Shanghang Zhang, <a href="https://stan-haochen.github.io/">Hao Chen</a>, Zhe Li, Kai Zhu<sup title="Project Lead">‡</sup>
+            </p>
+            <p class="paper-venue"><em>CVPR Workshop (EmbodiedAIinLife)</em>, 2026</p>
+            <p class="paper-links">
+              <a href="https://arxiv.org/abs/2602.23893">Paper</a> /
+              <a href="https://huggingface.co/datasets/inclusionAI/OpenAoE-2000h" title="Open-AoE dataset on Hugging Face">Project Page</a> /
+              <a href="https://github.com/ant-research/Open-AoE" title="Open-AoE code and tools">Code</a>
+            </p>
+          </div>
+        </article>
 
         <!-- LEGaussians -->
-        <div class="paper" onmouseout="legaussian_stop()" onmouseover="legaussian_start()">
+        <article class="paper selected">
           <div class="paper-thumb">
-            <div class="one">
-              <div class="two" id="legaussian_image">
-                <video width="100%" muted autoplay loop>
-                  <source src="img/legaussian_none.mp4" type="video/mp4">
-                </video>
-              </div>
-              <img src="img/legaussian.png" alt="LEGaussians">
-            </div>
+            <img src="img/legaussian.png" width="1452" height="560" alt="LEGaussians" loading="lazy">
           </div>
           <div class="paper-meta">
-            <p class="paper-title">LEGaussians: Language Embedded 3D Gaussians for Open-Vocabulary Scene Understanding</p>
+            <h4 class="paper-title">LEGaussians: Language Embedded 3D Gaussians for Open-Vocabulary Scene Understanding</h4>
             <p class="paper-authors">
-              <strong>Jin-Chuan Shi</strong>,
-              <a href="http://miaowang.me/">Miao Wang</a>,
-              <a href="https://scholar.google.com/citations?user=LTzbpW8AAAAJ&hl=zh-CN">Hao-Bin Duan</a>,
-              Shao-Hua Guan
+              <strong>Jin-Chuan Shi</strong>, <a href="http://miaowang.me/">Miao Wang</a>, <a href="https://scholar.google.com/citations?user=LTzbpW8AAAAJ&amp;hl=zh-CN">Hao-Bin Duan</a>, Shao-Hua Guan
             </p>
             <p class="paper-venue"><em>CVPR</em>, 2024 / <em>TPAMI</em>, 2025</p>
             <p class="paper-links">
-              <a href="https://arxiv.org/pdf/2311.18482.pdf">Paper</a> /
+              <a href="https://arxiv.org/abs/2311.18482">Paper</a> /
               <a href="https://buaavrcg.github.io/LEGaussians/">Project Page</a> /
-              <a href="https://github.com/Chuan-10/LEGaussians">Code</a>
+              <a href="https://github.com/buaavrcg/LEGaussians">Code</a>
             </p>
-            <p class="paper-metrics" data-repo="Chuan-10/LEGaussians" data-works="UeHWp8X0CEIC,Tyk-4Ss8FVUC" data-work-labels="CVPR,TPAMI">
-              <a class="paper-metric" href="https://github.com/Chuan-10/LEGaussians/stargazers" data-stars title="GitHub stars, updated weekly">
+            <p class="paper-metrics" data-repo="buaavrcg/LEGaussians" data-works="UeHWp8X0CEIC,Tyk-4Ss8FVUC" data-work-labels="CVPR,TPAMI">
+              <a class="paper-metric" href="https://github.com/buaavrcg/LEGaussians/stargazers" data-stars title="GitHub stars, updated weekly">
                 <span class="star-icon" aria-hidden="true">★</span> <span class="metric-value" data-value>174</span> stars
               </a>
               <span class="paper-metric" data-citations title="CVPR and TPAMI citations from Google Scholar">
-                <span class="metric-value" data-value>—</span> citations <span class="metric-source">(Google Scholar)</span>
+                <span class="metric-value" data-value>—</span> citations
               </span>
             </p>
           </div>
-        </div>
-        <script type="text/javascript">
-          function legaussian_start() { document.getElementById('legaussian_image').style.opacity = "1"; }
-          function legaussian_stop()  { document.getElementById('legaussian_image').style.opacity = "0"; }
-          legaussian_stop();
-        </script>
+        </article>
 
         <!-- BakedAvatar -->
-        <div class="paper" onmouseout="bakedavatar_stop()" onmouseover="bakedavatar_start()">
+        <article class="paper selected">
           <div class="paper-thumb">
-            <div class="one">
-              <div class="two" id="bakedavatar_image">
-                <video width="100%" muted autoplay loop>
-                  <source src="img/bakedavatar_none.mp4" type="video/mp4">
-                </video>
-              </div>
-              <img src="img/bakedavatar.png" alt="BakedAvatar">
-            </div>
+            <img src="img/bakedavatar.png" width="3906" height="2167" alt="BakedAvatar" loading="lazy">
           </div>
           <div class="paper-meta">
-            <p class="paper-title">BakedAvatar: Baking Neural Fields for Real-Time Head Avatar Synthesis</p>
+            <h4 class="paper-title">BakedAvatar: Baking Neural Fields for Real-Time Head Avatar Synthesis</h4>
             <p class="paper-authors">
-              <a href="https://scholar.google.com/citations?user=LTzbpW8AAAAJ&hl=zh-CN">Hao-Bin Duan</a>,
-              <a href="http://miaowang.me/">Miao Wang</a>,
-              <strong>Jin-Chuan Shi</strong>,
-              Xu-Chuan Chen,
-              <a href="https://yanpei.me/">Yan-Pei Cao</a>
+              <a href="https://scholar.google.com/citations?user=LTzbpW8AAAAJ&amp;hl=zh-CN">Hao-Bin Duan</a>, <a href="http://miaowang.me/">Miao Wang</a>, <strong>Jin-Chuan Shi</strong>, Xu-Chuan Chen, <a href="https://yanpei.me/">Yan-Pei Cao</a>
             </p>
             <p class="paper-venue"><em>ACM Transactions on Graphics (SIGGRAPH Asia)</em>, 2023</p>
             <p class="paper-links">
@@ -237,21 +344,57 @@
                 <span class="star-icon" aria-hidden="true">★</span> <span class="metric-value" data-value>306</span> stars
               </a>
               <span class="paper-metric" data-citations title="Citations from Google Scholar">
-                <span class="metric-value" data-value>—</span> citations <span class="metric-source">(Google Scholar)</span>
+                <span class="metric-value" data-value>—</span> citations
               </span>
             </p>
           </div>
-        </div>
-        <script type="text/javascript">
-          function bakedavatar_start() { document.getElementById('bakedavatar_image').style.opacity = "1"; }
-          function bakedavatar_stop()  { document.getElementById('bakedavatar_image').style.opacity = "0"; }
-          bakedavatar_stop();
-        </script>
+        </article>
 
+        <!-- SceneFusion -->
+        <article class="paper">
+          <div class="paper-meta">
+            <h4 class="paper-title">SceneFusion: Room-Scale Environmental Fusion for Efficient Traveling Between Separate Virtual Environments</h4>
+            <p class="paper-authors">
+              <a href="http://miaowang.me/">Miao Wang</a>, <a href="https://scholar.google.com/citations?user=2h1R-cMAAAAJ&amp;hl=en">Yi-Jun Li</a>, <strong>Jin-Chuan Shi</strong>, <a href="https://www.inf.uni-hamburg.de/en/inst/ab/hci/people/steinicke.html">Frank Steinicke</a>
+            </p>
+            <p class="paper-venue"><em>IEEE Transactions on Visualization and Computer Graphics</em>, 2023</p>
+            <p class="paper-links">
+              <a href="https://ieeexplore.ieee.org/document/10113740">Paper</a>
+            </p>
+          </div>
+        </article>
+
+        <!-- Bullet Comments for 360° Video -->
+        <article class="paper">
+          <div class="paper-meta">
+            <h4 class="paper-title">Bullet Comments for 360° Video</h4>
+            <p class="paper-authors">
+              <a href="https://scholar.google.com/citations?user=2h1R-cMAAAAJ&amp;hl=en">Yi-Jun Li</a>, <strong>Jin-Chuan Shi</strong>, <a href="https://fanglue.github.io/">Fang-Lue Zhang</a>, <a href="http://miaowang.me/">Miao Wang</a>
+            </p>
+            <p class="paper-venue"><em>IEEE VR</em>, 2022</p>
+            <p class="paper-links">
+              <a href="https://ieeexplore.ieee.org/document/9756782">Paper</a>
+            </p>
+          </div>
+        </article>
+
+        <!-- Scene-Context-Aware Indoor Object Selection and Movement in VR -->
+        <article class="paper">
+          <div class="paper-meta">
+            <h4 class="paper-title">Scene-Context-Aware Indoor Object Selection and Movement in VR</h4>
+            <p class="paper-authors">
+              <a href="http://miaowang.me/">Miao Wang</a>, Zi-Ming Ye, <strong>Jin-Chuan Shi</strong>, <a href="https://yongliangyang.net/">Yong-Liang Yang</a>
+            </p>
+            <p class="paper-venue"><em>IEEE VR</em>, 2021</p>
+            <p class="paper-links">
+              <a href="https://ieeexplore.ieee.org/document/9417774">Paper</a>
+            </p>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- ③ SELECTED HONORS AND AWARDS -->
+    <!-- ④ SELECTED HONORS AND AWARDS -->
     <section id="honors">
       <h2 class="section-heading">Selected Honors and Awards</h2>
       <ul class="simple-list">
@@ -273,7 +416,7 @@
     <!-- ⑥ FOOTER -->
     <footer>
       <p>
-        Last updated: Dec. 2026 &nbsp;·&nbsp;
+        Last updated: Dec. 18, 2026 &nbsp;·&nbsp;
         Web page design credit to <a href="https://jonbarron.info">Jon Barron</a>
       </p>
     </footer>
