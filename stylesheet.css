@@ -261,26 +261,6 @@ section { margin-bottom: 44px; }
   font-size: 13px;
 }
 
-.paper-group {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  margin: 20px 0 0;
-  font-size: 14px;
-  line-height: 1.5;
-  font-weight: 600;
-  color: var(--accent);
-}
-
-.paper-group::after {
-  content: '';
-  flex: 1;
-  height: 1px;
-  background: var(--border);
-}
-
-.paper + .paper-group { margin-top: 12px; }
-
 .paper {
   display: flex;
   gap: 26px;
@@ -302,7 +282,7 @@ section { margin-bottom: 44px; }
 }
 
 /* The URL fragment opens the complete list, including without JavaScript. */
-.publication-heading:not(:target) ~ .papers :is(.paper-group, .paper:not(.selected)),
+.publication-heading:not(:target) ~ .papers .paper:not(.selected),
 .publication-heading:target ~ .papers :is(.paper-thumb, .paper-metrics) {
   display: none;
 }
