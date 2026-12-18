@@ -14,8 +14,6 @@ from urllib.request import Request, urlopen
 
 AUTHOR_ID = 'N1Imm0oAAAAJ'
 ARTICLE_IDS = (
-    'UebtZRa9Y70C',  # ReDexT
-    'LkGwnXOMwfcC',  # VACO
     'YsMSGLbcyi4C',  # TriSplat
     'ufrVoPGSRksC',  # AGILE
     'UeHWp8X0CEIC',  # LEGaussians (CVPR)
