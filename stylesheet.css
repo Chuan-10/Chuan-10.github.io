@@ -254,7 +254,6 @@ section { margin-bottom: 44px; }
 }
 
 .publication-heading nav a:hover { color: var(--link-hover); }
-.publication-heading a span { font-size: 13px; }
 
 .publication-legend {
   color: var(--text-muted);
