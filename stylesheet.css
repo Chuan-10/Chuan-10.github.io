@@ -281,27 +281,9 @@ section { margin-bottom: 44px; }
 }
 
 /* The URL fragment opens the complete list, including without JavaScript. */
-.publication-heading:not(:target) ~ .papers .paper:not(.selected),
-.publication-heading:target ~ .papers :is(.paper-thumb, .paper-metrics) {
+.publication-heading:not(:target) ~ .papers .paper:not(.selected) {
   display: none;
 }
-
-.publication-heading:target ~ .papers .paper {
-  padding: 16px 0;
-}
-
-.publication-heading:target ~ .papers .paper + .paper {
-  border-top: 1px solid var(--border);
-}
-
-.publication-heading:target ~ .papers .paper-title { margin-bottom: 2px; }
-
-.publication-heading:target ~ .papers :is(.paper-venue, .paper-links) {
-  display: inline-block;
-  margin-bottom: 0;
-}
-
-.publication-heading:target ~ .papers .paper-venue { margin-right: 12px; }
 
 /* paper text */
 .paper-meta { flex: 1; min-width: 0; }
@@ -495,7 +477,6 @@ span.highlight { background-color: #FFF8E6; }
   .news-list li { grid-template-columns: 5.2em minmax(0, 1fr); }
   .news-list time { font-size: 13px; }
   .publication-heading nav { gap: 14px; font-size: 14px; }
-  .publication-heading:target ~ .papers .paper-venue { display: block; margin-right: 0; }
   .paper { flex-direction: column; gap: 14px; }
   .paper-thumb { max-width: 100%; align-self: center; }
 }
